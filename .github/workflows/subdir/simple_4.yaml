@@ -1,0 +1,18 @@
+name: Simple4
+
+on: [push, fork]
+
+jobs:
+  simple4_1:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Simple4-1 step1 check cpuinfo"
+        run:  cat /proc/cpuinfo
+      - name: "Simple4-1 step2 check gccver"
+        run: gcc -v
+
+  simple4_2:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Simple4-2 step1 check cpuinfo"
+        run: cat /proc/cpuinfo
